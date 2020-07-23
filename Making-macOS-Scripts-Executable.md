@@ -14,7 +14,7 @@
 
 ### Next steps
 1. To run the script, double-click the script that you made executable.
-1. If needed, accept every security prompt. See [Accepting macOS Script Security Prompts](https://github.com/rafalkaron/PrincePal/wiki/Accepting-macOS-Script-Security-Prompts).
+1. If needed, accept every security prompt. See [Accepting macOS Security Prompts](https://github.com/rafalkaron/PrincePal/wiki/Accepting-macOS-Security-Prompts).
 
 ### Troubleshooting
 1. If the script still does not run, at the prompt, enter `xattr -rc <script_filepath>`. 
