@@ -1,0 +1,1 @@
+Get back to [PrincePal Readme](https://github.com/rafalkaron/PrincePal).
